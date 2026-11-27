@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trazzzo · Cartografía técnica en QGIS</title>
+  <meta name="description" content="Mapas de ubicación, cuadros de coordenadas y preparación de capas en QGIS. Trabajo directo desde Cajamarca para encargos remotos en todo el Perú.">
+  <meta name="author" content="Trazzzo">
+  <meta name="theme-color" content="#F1F0EC">
+  <meta property="og:title" content="Trazzzo · Cartografía técnica en QGIS">
+  <meta property="og:description" content="Mapas de ubicación, cuadros de coordenadas y preparación de capas en QGIS. Trabajo directo desde Cajamarca para encargos remotos en todo el Perú.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <!-- Cuando el sitio tenga dominio, sustituir og:image por la URL absoluta. -->
+  <meta property="og:image" content="/assets/og.png">
+  <meta property="og:image:alt" content="Trazzzo, cartografía técnica en QGIS, sobre papel hueso con una rampa frambuesa.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/simbolo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="page-frame bar">
+      <a class="brand" href="#inicio">
+        <img src="/assets/simbolo.svg" width="80" height="80" alt="">
+        <span>Trazzzo</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#destacados">Destacados</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#alcance">Alcance</a>
+        <a href="#contacto">Cotizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="page-frame">
+      <section class="hero" id="inicio" aria-labelledby="titulo">
+        <div class="hero-copy">
+          <p class="kicker">
+            <span class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            Cajamarca · trabajo directo
+          </p>
+          <h1 id="titulo">Cartografía técnica<br class="desktop-break"> en QGIS.</h1>
+          <p class="lede">Mapas de ubicación, cuadros de coordenadas y capas ordenadas. Trabajo en QGIS desde Cajamarca y atiendo encargos remotos a todo el Perú.</p>
+          <!-- TRAZZZO_HANDLE y CONTACTO_PROTON son placeholders.
+               Sustituir el usuario de Messenger y el correo aquí, en la cotización y en el pie. -->
+          <div class="contact-actions" aria-label="Canales de contacto">
+            <a class="btn btn-primary" href="https://m.me/TRAZZZO_HANDLE" target="_blank" rel="noopener noreferrer">Cotizar por Messenger</a>
+            <a class="btn" href="mailto:CONTACTO_PROTON">Escribir por correo</a>
+          </div>
+          <figure class="anatomy">
+            <img src="/assets/contorno.svg" width="80" height="80" alt="">
+            <figcaption>Trazzzo<span>Símbolo · trazo y celda</span></figcaption>
+          </figure>
+        </div>
+        <figure class="territory">
+          <a href="/assets/u01-demo.svg">
+            <img src="/assets/u01-demo.svg" width="2314" height="1637" alt="Lámina demo U-01: mapa de ubicación de un predio simulado en Los Baños del Inca, con vías, canal, leyenda y membrete. UTM WGS84 zona 17S." fetchpriority="high">
+          </a>
+          <figcaption class="map-label"><span>U-01 · Demo</span><span>Los Baños del Inca</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="servicios" aria-labelledby="titulo-servicios">
+        <div class="section-intro">
+          <div>
+            <p class="kicker">
+              <span class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              01 · Entregables
+            </p>
+            <h2 id="titulo-servicios">Servicios y entregables</h2>
+          </div>
+          <p>Tres encargos que preparo con más frecuencia, de la lámina al archivo.</p>
+        </div>
+        <ul class="cards">
+          <li class="card">
+            <p class="card-index">U · Ubicación</p>
+            <h3>Mapas de ubicación y contexto</h3>
+            <p>El predio, el entorno, los localizadores y la leyenda, armados como lámina.</p>
+          </li>
+          <li class="card">
+            <p class="card-index">PT · Vértices</p>
+            <h3>Cuadros de coordenadas y medidas</h3>
+            <p>Tabla de vértices y medidas de los lados, cotejadas con el plano de respaldo.</p>
+          </li>
+          <li class="card">
+            <p class="card-index">Capas · WGS84</p>
+            <h3>Preparación y orden de capas</h3>
+            <p>Limpieza, reproyección a WGS84/UTM y empaquetado en KMZ, SHP o GeoPackage.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="destacados" aria-labelledby="titulo-destacados">
+        <div class="section-intro">
+          <div>
+            <p class="kicker">
+              <span class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              02 · Muestras
+            </p>
+            <h2 id="titulo-destacados">Destacados</h2>
+          </div>
+          <div>
+            <p>Dos muestras de cómo se presentan los datos, desde un mapa de ubicación hasta el cuadro de medidas de un predio simulado.</p>
+            <a class="text-link" href="#proceso">Cómo trabajamos</a>
+          </div>
+        </div>
+
+        <article class="feature" id="muestra-u01">
+          <div class="feature-visual">
+            <a href="/assets/u01-demo.svg">
+              <img src="/assets/u01-demo.svg" width="2314" height="1637" alt="Lámina U-01 con el mapa, la cuadrícula, la leyenda y el membrete del predio simulado." loading="lazy">
+            </a>
+          </div>
+          <div class="feature-copy">
+            <h3>Mapa de ubicación U-01</h3>
+            <p>Demo de un predio simulado en Los Baños del Inca, Cajamarca, en UTM WGS84 17S. La lámina reúne el área, el entorno y la leyenda. Se entrega en PDF y, si el encargo lo pide, en QGIS editable.</p>
+            <p class="attribution">Vías y canales: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> · Predio simulado</p>
+            <a class="text-link" href="/assets/u01-demo.svg">Ver lámina completa</a>
+          </div>
+        </article>
+
+        <article class="feature feature-reverse" id="muestra-pt01">
+          <div class="feature-visual">
+            <a href="/assets/pt01-demo.svg">
+              <img src="/assets/pt01-demo.svg" width="1500" height="1061" alt="Lámina PT-01: plano de un predio simulado de seis vértices, con medidas de los lados y cuadro de coordenadas." loading="lazy">
+            </a>
+          </div>
+          <div class="feature-copy">
+            <h3>Cuadros de coordenadas y medidas</h3>
+            <p>La demo PT-01 reúne seis vértices simulados, las medidas de sus lados y el plano para cotejarlas. Las coordenadas son las mismas de la lámina U-01.</p>
+            <a class="text-link" href="/assets/pt01-demo.svg">Ver lámina completa</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="proceso" aria-labelledby="titulo-proceso">
+        <div class="section-intro">
+          <div>
+            <p class="kicker">
+              <span class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              03 · Pasos
+            </p>
+            <h2 id="titulo-proceso">Cómo trabajamos</h2>
+          </div>
+          <p>Tres pasos cortos. Sin vueltas de por medio.</p>
+        </div>
+        <ol class="modules">
+          <li>
+            <span class="module-no" aria-hidden="true">01</span>
+            <div>
+              <h3>Envías</h3>
+              <p>KMZ, SHP, coordenadas o una referencia.</p>
+            </div>
+          </li>
+          <li>
+            <span class="module-no" aria-hidden="true">02</span>
+            <div>
+              <h3>Validamos</h3>
+              <p>Reviso contigo el alcance, el formato y el plazo.</p>
+            </div>
+          </li>
+          <li>
+            <span class="module-no" aria-hidden="true">03</span>
+            <div>
+              <h3>Recibes</h3>
+              <p>PDF y los editables que acordemos.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" id="quien" aria-labelledby="titulo-quien">
+        <div class="section-intro">
+          <div>
+            <p class="kicker">
+              <span class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              04 · Cajamarca
+            </p>
+            <h2 id="titulo-quien">Quién está detrás</h2>
+          </div>
+        </div>
+        <p class="about-copy">Trabajo los encargos en QGIS, desde Cajamarca. Si escribes, hablas conmigo: miro lo que envías, confirmo el alcance y te devuelvo la lámina. El trato es directo y el trabajo es remoto, para encargos en todo el Perú.</p>
+        <p class="facts-line">Cajamarca, Perú · 100 % remoto · QGIS / WGS84 UTM · Trato directo</p>
+      </section>
+
+      <section class="section" id="alcance" aria-labelledby="titulo-alcance">
+        <p class="kicker">
+          <span class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          05 · Antes de escribir
+        </p>
+        <h2 id="titulo-alcance">Alcance y preguntas rápidas</h2>
+        <ul class="qa">
+          <li>
+            <h3>100 % gabinete</h3>
+            <p>Todo el trabajo es remoto, de escritorio. No incluye salida a campo.</p>
+          </li>
+          <li>
+            <h3>Formatos</h3>
+            <p>PDF para entregar y, cuando hace falta, el proyecto QGIS editable.</p>
+          </li>
+          <li>
+            <h3>Referencia</h3>
+            <p>Encargos pequeños: S/ 100–200, en 48–72 h.</p>
+          </li>
+          <li>
+            <h3>Ajustes</h3>
+            <p>Una ronda de ajustes menores va incluida.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="contacto" aria-labelledby="titulo-contacto">
+        <div class="contact-band">
+          <div>
+            <p class="kicker">
+              <span class="ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              06 · Encargo
+            </p>
+            <h2 id="titulo-contacto">Cotiza tu encargo</h2>
+            <p>Cuéntame qué necesitas, pásame una muestra y la fecha en que lo quieres.</p>
+            <p class="price-line">Encargos pequeños · <span>S/ 100–200</span> · <span>48–72 h</span></p>
+          </div>
+          <!-- Mismos placeholders TRAZZZO_HANDLE y CONTACTO_PROTON que en el hero. -->
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://m.me/TRAZZZO_HANDLE" target="_blank" rel="noopener noreferrer">Cotizar por Messenger</a>
+            <a class="btn" href="mailto:CONTACTO_PROTON">Escribir por correo</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="pie">
+    <div class="footer-ramp" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="page-frame footer-sheet">
+      <p class="ramp-key" aria-hidden="true"><span>Papel</span><span>Frambuesa</span><span>Tinta</span></p>
+      <div class="footer-meta" aria-hidden="true">
+        <div class="scale-lock">
+          <p class="meta-label">Escala gráfica · referencia</p>
+          <div class="scalebar"><i></i><i></i><i></i><i></i></div>
+          <p class="scale-nums"><span>0</span><span>50</span><span>100 m</span></p>
+        </div>
+        <p class="coords">17S · 780440 E<br>9208010 N<span>Vértice 1 · demo U-01</span></p>
+      </div>
+
+      <p class="footer-wordmark">Trazzzo</p>
+
+      <div class="footer-main">
+        <div>
+          <p class="footer-lead">Cartografía técnica en QGIS</p>
+          <p>Cajamarca, Perú · Trabajo directo · Atención remota</p>
+          <!-- Mismos placeholders TRAZZZO_HANDLE y CONTACTO_PROTON. -->
+          <div class="footer-actions">
+            <a class="btn btn-primary" href="https://m.me/TRAZZZO_HANDLE" target="_blank" rel="noopener noreferrer">Cotizar por Messenger</a>
+            <a class="btn" href="mailto:CONTACTO_PROTON">Escribir por correo</a>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Navegación del pie">
+          <a href="#servicios">Servicios</a>
+          <a href="#destacados">Destacados</a>
+          <a href="#proceso">Cómo trabajamos</a>
+          <a href="#quien">Quién está detrás</a>
+          <a href="#alcance">Alcance</a>
+          <a href="#contacto">Cotizar</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <a href="/privacidad">Privacidad</a>
+        <a href="#inicio">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
